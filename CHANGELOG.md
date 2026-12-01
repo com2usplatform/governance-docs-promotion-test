@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5 - 2026-11-30
+
+- Package the existing synthetic documentation for the first npm publication test.
+
 ## 0.1.4 - 2026-11-12
 
 - Clarify that the example counts are synthetic illustrations rather than measured data.
