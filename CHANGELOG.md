@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6 - 2026-12-07
+
+- Clarify how to check the total in the synthetic example.
+- Update the npm installation and GitHub Release download examples for 0.1.6.
+
 ## 0.1.5 - 2026-11-30
 
 - Package the existing synthetic documentation for the first npm publication test.
