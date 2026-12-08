@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7 - 2026-12-08
+
+- Update the installation and download examples for a synthetic package publishing regression test.
+
 ## 0.1.6 - 2026-12-07
 
 - Clarify how to check the total in the synthetic example.
