@@ -1,6 +1,6 @@
 {
   "name": "@com2usplatform/governance-docs-promotion-test",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Synthetic documentation fixture for testing npm publishing controls.",
   "license": "Apache-2.0",
   "repository": {
