@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9 - 2026-12-15
+
+- Update the installation examples and make the contribution and security links absolute so they open from the npm package.
+
 ## 0.1.8 - 2026-12-15
 
 - Update the installation and download examples for the first one-pass automated promotion review test.
