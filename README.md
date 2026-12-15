@@ -2,13 +2,13 @@
 
 Official repository: https://github.com/com2usplatform/governance-docs-promotion-test
 
-Product: governance · Domain: docs · Version: 0.1.7 · Lifecycle: active
+Product: governance · Domain: docs · Version: 0.1.8 · Lifecycle: active
 
 This is a synthetic documentation fixture for testing npm publication controls. It has no production consumers and contains no customer or operational data.
 
 ## Get the test package
 
-Use `npm install @com2usplatform/governance-docs-promotion-test@0.1.7`, or download the `.tgz` from [the v0.1.7 release](https://github.com/com2usplatform/governance-docs-promotion-test/releases/tag/v0.1.7) and run `npm install ./<downloaded-file>.tgz`.
+Use `npm install @com2usplatform/governance-docs-promotion-test@0.1.8`, or download the `.tgz` from [the v0.1.8 release](https://github.com/com2usplatform/governance-docs-promotion-test/releases/tag/v0.1.8) and run `npm install ./<downloaded-file>.tgz`.
 
 The package contains [a plain-text example](docs/example.md) and has no executable code.
 

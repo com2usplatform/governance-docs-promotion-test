@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8 - 2026-12-15
+
+- Update the installation and download examples for the first one-pass automated promotion review test.
+
 ## 0.1.7 - 2026-12-08
 
 - Update the installation and download examples for a synthetic package publishing regression test.
