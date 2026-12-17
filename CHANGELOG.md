@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.10 - 2026-12-17
+
+- Clarify in the synthetic example that the order of the rows does not affect the total.
+- Update the npm installation and GitHub Release download examples for 0.1.10.
+
 ## 0.1.9 - 2026-12-15
 
 - Update the installation examples and make the contribution and security links absolute so they open from the npm package.
